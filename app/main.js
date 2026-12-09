@@ -14974,9 +14974,6 @@ Error generating stack: ` + i.message + `
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "av-suggest-label", children: "\u062C\u0631\u0628:" }),
         ["\u0632\u064A\u0646\u0629 \u0631\u0645\u0636\u0627\u0646", "\u0641\u0648\u0627\u0646\u064A\u0633", "\u0645\u0644\u0627\u0628\u0633 \u0623\u0637\u0641\u0627\u0644", "\u0645\u0644\u0627\u0628\u0633 \u062D\u0631\u064A\u0645\u064A", "\u0623\u062D\u0630\u064A\u0629"].map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "av-suggest-chip", onClick: () => setQ(s), children: s }, s))
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "av-dl", onClick: onDownload, children: "\u062A\u0646\u0632\u064A\u0644" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-landing-name", dir: "ltr", children: "Acuvance" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-landing-note", children: "iPhone \xB7 Android \xB7 \u062B\u0628\u0651\u062A\u0647 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629" }),
       open && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InstallSheet, { onClose: () => setOpen(false) })
     ] }) });
   }
@@ -15239,6 +15236,7 @@ Error generating stack: ` + i.message + `
     const [q, setQ, savedQ] = useLocalState("query.v1", "");
     const favs = useFavs();
     let page;
+    let isHome = false;
     if (pathname.startsWith("/product/")) {
       page = /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductPage, { sku: decodeURIComponent(pathname.split("/")[2] || ""), favs });
     } else if (pathname.startsWith("/results")) {
@@ -15252,12 +15250,13 @@ Error generating stack: ` + i.message + `
     } else if (pathname === "/") {
       return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileCard, { lang: "ar", dir: "rtl", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Landing, {}) });
     } else {
+      isHome = true;
       page = /* @__PURE__ */ (0, import_jsx_runtime.jsx)(HomePage, { q, setQ: (v) => {
         if (savedQ.ready) setQ(v);
       } });
     }
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileCard, { lang: "ar", dir: "rtl", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-app", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-bg", style: { backgroundImage: `url(${bg_cyberpunk_default})` }, "aria-hidden": "true" }),
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FileCard, { lang: "ar", dir: "rtl", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: isHome ? "av-app av-hw" : "av-app", children: [
+      isHome ? null : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-bg", style: { backgroundImage: `url(${bg_cyberpunk_default})` }, "aria-hidden": "true" }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NavLink, { to: "/app", className: "av-topbrand", children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { dir: "ltr", children: "Acuvance" }),
         " ",
