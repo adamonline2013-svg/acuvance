@@ -14520,8 +14520,6 @@ Error generating stack: ` + i.message + `
     { sku: "N42610704A", name: "\u0641\u0627\u0646\u0648\u0633 \u0631\u0645\u0636\u0627\u0646 \u0628\u062D\u0627\u0645\u0644 \u0630\u0647\u0628\u064A 15x15x48\u0633\u0645", price: 91.18, old: 108.85, rating: null, rcount: null, cat: "lantern", specs: [{ "label": "15x15x48 \u0633\u0645", "verified": false }], sellerSpecs: [{ "k": "\u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629", "v": "\u0631\u0645\u0636\u0627\u0646" }, { "k": "\u0627\u0644\u0644\u0648\u0646", "v": "\u0630\u0647\u0628\u064A" }, { "k": "\u0631\u0642\u0645 \u0627\u0644\u0645\u0648\u062F\u064A\u0644", "v": "YMR-18A0153G-L" }], imgs: [N42610704A_1_default] },
     { sku: "Z0E34531D4114CC188575Z", name: "\u0632\u064A\u0646\u0629 \u0631\u0645\u0636\u0627\u0646 \u0628\u0634\u0643\u0644 \u0641\u0627\u0646\u0648\u0633 \u0627\u0628\u064A\u0636 \u0628\u0627\u0631\u062A\u0641\u0627\u0639 45 \u0633\u0645 \u064A\u0639\u0645\u0644 \u06283 \u0628\u0637\u0627\u0631\u064A\u0627\u062A AA", price: 127.55, old: null, rating: null, rcount: null, cat: "lantern", specs: [{ "label": "45 \u0633\u0645", "verified": false }], sellerSpecs: [{ "k": "\u0627\u0644\u0644\u0648\u0646", "v": "\u0630\u0647\u0628" }], imgs: [Z0E34531D4114CC188575Z_1_default] },
     { sku: "N42610700A", name: "\u0641\u0627\u0646\u0648\u0633 \u0631\u0645\u0636\u0627\u0646 \u0628\u062D\u0627\u0645\u0644 \u0630\u0647\u0628\u064A 12x12x54\u0633\u0645", price: 96, old: 167.2, rating: "2.3", rcount: "3", cat: "lantern", specs: [{ "label": "12x12x54 \u0633\u0645", "verified": false }], sellerSpecs: [{ "k": "\u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629", "v": "\u0631\u0645\u0636\u0627\u0646" }, { "k": "\u0627\u0644\u0644\u0648\u0646", "v": "\u0630\u0647\u0628\u064A" }, { "k": "\u0631\u0642\u0645 \u0627\u0644\u0645\u0648\u062F\u064A\u0644", "v": "YMR-18A0077G-M" }], imgs: [N42610700A_1_default] },
-    { sku: "Z26960BD41552E9D42337Z", name: "\u0634\u0631\u064A\u0637 \u0625\u0636\u0627\u0621\u0629 LED \u0646\u064A\u0648\u0646 \u0645\u0631\u0646 RGB-IC \u0628\u0637\u0648\u0644 5 \u0623\u0645\u062A\u0627\u0631\u060C \u064A\u062A\u0645\u064A\u0632 \u0628\u0645\u0632\u0627\u0645\u0646\u0629 \u0645\u0639 \u0627\u0644\u0645\u0648\u0633\u064A\u0642\u0649 \u0648\u0627\u0644\u062A\u062D\u0643\u0645 \u0639\u0628\u0631 \u0627\u0644\u062A\u0637\u0628\u064A\u0642\u060C \u0648\u064A\u0639\u0645\u0644 \u0628\u0645\u0646\u0641\u0630 USB.", price: 44.6, old: 66.28, rating: null, rcount: null, cat: "string", specs: [{ "label": "5 \u0645\u062A\u0631", "verified": false }], sellerSpecs: [], imgs: [Z26960BD41552E9D42337Z_1_default, Z26960BD41552E9D42337Z_2_default, Z26960BD41552E9D42337Z_3_default, Z26960BD41552E9D42337Z_4_default] },
-    { sku: "ZF3FE2B678562001BB7FBZ", name: "\u0634\u0631\u064A\u0637 \u0625\u0636\u0627\u0621\u0629 LED \u0630\u0643\u064A RGBIC \u0644\u0644\u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0645\u062D\u064A\u0637\u0629\u060C \u064A\u062F\u0639\u0645 \u0627\u0644\u062A\u062D\u0643\u0645 \u0639\u0628\u0631 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0648\u0627\u0644\u0623\u0648\u0627\u0645\u0631 \u0627\u0644\u0635\u0648\u062A\u064A\u0629 \u0648\u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629 \u0645\u0639 \u0627\u0644\u0645\u0648\u0633\u064A\u0642\u0649\u060C \u064A\u0639\u0645\u0644 \u0628\u0645\u0646\u0641\u0630 USB\u060C \u0639\u0628\u0648\u0629 \u0648\u0627\u062D\u062F\u0629.", price: 40, old: 48.95, rating: null, rcount: null, cat: "string", specs: [], sellerSpecs: [{ "k": "\u0627\u0644\u0645\u0648\u0627\u062F \u0627\u0644\u0623\u0633\u0627\u0633\u064A\u0629", "v": "\u0628\u0644\u0627\u0633\u062A\u064A\u0643" }, { "k": "\u0627\u0644\u0644\u0648\u0646", "v": "multicolour" }], imgs: [ZF3FE2B678562001BB7FBZ_1_default, ZF3FE2B678562001BB7FBZ_2_default, ZF3FE2B678562001BB7FBZ_3_default, ZF3FE2B678562001BB7FBZ_4_default] },
     { sku: "ZFBDC6DEABE6EF79332F4Z", name: "\u0625\u0636\u0627\u0621\u0629 \u0631\u0645\u0636\u0627\u0646: \u0647\u0644\u0627\u0644\u0627\u0646 \u0645\u0639 \u0646\u062C\u0645\u0629\u060C \u0646\u062C\u0645\u062A\u0627\u0646 \u0643\u0628\u064A\u0631\u062A\u0627\u0646 \u06484 \u0646\u062C\u0648\u0645 \u0635\u063A\u064A\u0631\u0629\u060C \u0648\u0625\u0636\u0627\u0621\u0629 \u0639\u0644\u0649 \u0634\u0643\u0644 \xAB\u0631\u0645\u0636\u0627\u0646 \u0643\u0631\u064A\u0645\xBB.", price: 21.62, old: 28, rating: null, rcount: null, cat: "string", specs: [], sellerSpecs: [{ "k": "\u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629", "v": "\u0631\u0645\u0636\u0627\u0646" }, { "k": "\u0631\u0642\u0645 \u0627\u0644\u0645\u0648\u062F\u064A\u0644", "v": "B-31S" }], imgs: [ZFBDC6DEABE6EF79332F4Z_1_default] },
     { sku: "Z69C5756B9D2E1EEA83CCZ", name: "\u0623\u0636\u0648\u0627\u0621 \u0633\u062A\u0627\u0631 \u0648\u0642\u0645\u0631 LED \u0628\u0637\u0648\u0644 3.5 \u0645\u062A\u0631 \u0645\u0646 Joxfull\u060C \u0623\u0636\u0648\u0627\u0621 \u062E\u0631\u0627\u0641\u064A\u0629 \u0628\u064A\u0636\u0627\u0621 \u062F\u0627\u0641\u0626\u0629 \u0645\u0642\u0627\u0648\u0645\u0629 \u0644\u0644\u0645\u0627\u0621\u060C \u0645\u0639 \u0648\u0636\u0639\u064A\u0646 \u0648\u0627\u0645\u0636\u064A\u0646\u060C \u0644\u062A\u0632\u064A\u064A\u0646 \u0627\u0644\u062D\u0641\u0644\u0627\u062A \u0648\u0627\u0644\u0639\u0637\u0644\u0627\u062A \u0648\u0631\u0645\u0636\u0627\u0646\u060C \u062A\u0623\u062A\u064A \u0645\u0639 \u0635\u0646\u062F\u0648\u0642 \u0628\u0637\u0627", price: 45.99, old: null, rating: null, rcount: null, cat: "string", specs: [{ "label": "3.5 \u0645\u062A\u0631", "verified": false }], sellerSpecs: [], imgs: [Z69C5756B9D2E1EEA83CCZ_1_default] },
     { sku: "N53060697A", name: "\u0633\u0644\u0633\u0644\u0629 \u0623\u0636\u0648\u0627\u0621 LED \u0639\u0644\u0649 \u0634\u0643\u0644 \u0646\u062C\u0648\u0645 \u0648\u0633\u062A\u0627\u0631\u0629 \u0642\u0645\u0631 \u0623\u0636\u0648\u0627\u0621 \u0632\u064A\u0646\u0629 \u0644\u0644\u0639\u0637\u0644\u0627\u062A \u0647\u062F\u064A\u0629 \u0631\u0645\u0636\u0627\u0646 \u0628\u0627\u0644\u0644\u0648\u0646 \u0627\u0644\u0630\u0647\u0628\u064A", price: 59, old: 65, rating: "4.6", rcount: "5", cat: "string", specs: [], sellerSpecs: [{ "k": "\u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0629", "v": "\u0631\u0645\u0636\u0627\u0646" }, { "k": "\u0627\u0644\u0644\u0648\u0646", "v": "Gold" }, { "k": "\u0631\u0642\u0645 \u0627\u0644\u0645\u0648\u062F\u064A\u0644", "v": "AS-110641-66" }], imgs: [N53060697A_1_default] },
@@ -14599,7 +14597,7 @@ Error generating stack: ` + i.message + `
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   var AR_D = "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669";
   function arNum(x) {
-    return String(x).replace(/[0-9]/g, (d) => AR_D[Number(d)]).replace(/\./g, "\u066B");
+    return String(x);
   }
   function fmtPrice(x) {
     return arNum(Number.isInteger(x) ? x : x.toFixed(2).replace(/0+$/, "").replace(/\.$/, ""));
@@ -14614,7 +14612,7 @@ Error generating stack: ` + i.message + `
   var CLOTHES_WORDS = ["\u0645\u0644\u0627\u0628\u0633", "\u0647\u062F\u0648\u0645", "\u062A\u064A\u0634\u064A\u0631\u062A", "\u062A\u064A\u0634\u064A\u0631\u062A", "\u0642\u0645\u064A\u0635", "\u0628\u0646\u0637\u0644\u0648\u0646", "\u0628\u0646\u0637\u0627\u0644", "\u0628\u0644\u0648\u0632\u0629", "\u0628\u0644\u0648\u0632\u0647", "\u062C\u0627\u0643\u064A\u062A", "\u062A\u0631\u0646\u062C", "\u0628\u064A\u062C\u0627\u0645\u0627", "\u0633\u0648\u064A\u062A\u0631", "\u0628\u0644\u0637\u0648", "\u0641\u0633\u062A\u0627\u0646", "\u0639\u0628\u0627\u064A\u0629"];
   var LANTERN_WORDS = ["\u0641\u0627\u0646\u0648\u0633", "\u0641\u0648\u0627\u0646\u064A\u0633"];
   var STRING_WORDS = ["\u0633\u0644\u0627\u0633\u0644", "\u0633\u0644\u0633\u0644\u0629", "\u062D\u0628\u0644", "\u062E\u064A\u0637", "\u062E\u064A\u0648\u0637", "\u0634\u0631\u064A\u0637", "\u0646\u0648\u0631", "\u0627\u0636\u0627\u0621\u0629", "\u0644\u0645\u0628\u0627\u062A"];
-  var DECOR_WORDS = ["\u0632\u064A\u0646\u0629", "\u0631\u0645\u0636\u0627\u0646", "\u062F\u064A\u0643\u0648\u0631", "\u062A\u0632\u064A\u064A\u0646"];
+  var DECOR_WORDS = ["\u0632\u064A\u0646\u0629", "\u0631\u0645\u0636\u0627\u0646", "\u062F\u064A\u0643\u0648\u0631", "\u062A\u0632\u064A\u064A\u0646", "\u0645\u0641\u0631\u0634", "\u0645\u0641\u0627\u0631\u0634", "\u0633\u0641\u0631\u0629", "\u0633\u0641\u0631\u0647", "\u0628\u0646\u0631", "\u0628\u0646\u0631\u0627\u062A", "\u0647\u0644\u0627\u0644"];
   function matchCats(query) {
     const q = normalize(query);
     if (!q) return ["lantern", "string"];
@@ -14633,7 +14631,9 @@ Error generating stack: ` + i.message + `
     const cats = [];
     if (has(LANTERN_WORDS)) cats.push("lantern");
     if (has(STRING_WORDS)) cats.push("string");
-    return cats.length ? cats : null;
+    if (cats.length) return cats;
+    const nameCats = [...new Set(PRODUCTS.filter((p) => tokens.some((t) => normalize(p.name).includes(t))).map((p) => p.cat))];
+    return nameCats.length ? nameCats : null;
   }
   var SHOPS = [
     {
@@ -14927,6 +14927,7 @@ Error generating stack: ` + i.message + `
     return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-landing av-landing-min", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "av-dl", onClick: () => nav("/app"), children: "\u062A\u0646\u0632\u064A\u0644" }) });
   }
   function HomePage({ q, setQ }) {
+    const nav = useNavigate();
     const [area, setArea, savedArea] = useLocalState("area.v1", "");
     const [open, setOpen] = (0, import_react.useState)(false);
     const deferred = useInstall();
@@ -14940,19 +14941,19 @@ Error generating stack: ` + i.message + `
     return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-home", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-hero", children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: icon_192_default, alt: "Acuvance", className: "av-landing-mark" }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { className: "av-appname", dir: "ltr", children: "Acuvance" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "av-landing-tag", children: "\u062F\u0648\u0631 \u0639\u0644\u0649 \u0623\u064A \u062D\u0627\u062C\u0629 \u0648\u0634\u0648\u0641 \u0623\u0631\u062E\u0635 \u0633\u0639\u0631 \xB7 \u0628\u062F\u0648\u0646 \u0625\u0639\u0644\u0627\u0646\u0627\u062A" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", { className: "av-search", action: "#/results", onSubmit: (e6) => e6.preventDefault(), children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", { className: "av-search", action: "#/results", onSubmit: (e6) => { e6.preventDefault(); nav("/results"); }, children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
           "input",
           {
             className: "av-search-input",
+            type: "search",
+            enterKeyHint: "search",
             placeholder: "\u062F\u0648\u0631 \u0639\u0644\u0649 \u0623\u064A \u062D\u0627\u062C\u0629\u2026",
             value: q,
             onChange: (e6) => setQ(e6.target.value),
             "aria-label": "\u0628\u062D\u062B"
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)(NavLink, { to: "/results", className: "av-search-go", children: "\u062F\u0648\u0631" })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-brand", children: [
         "\u062A\u0637\u0648\u064A\u0631 ",
@@ -14962,18 +14963,13 @@ Error generating stack: ` + i.message + `
         "input",
         {
           className: "av-area-input",
-          placeholder: "\u0627\u0643\u062A\u0628 \u0645\u0646\u0637\u0642\u062A\u0643\u2026 \u0645\u062B\u0644\u0627: \u0627\u0644\u0634\u0641\u0627\u060C \u0627\u0644\u0628\u0637\u062D\u0627\u0621\u060C \u0643\u0641\u0631 \u0627\u0644\u0634\u064A\u062E",
-          value: area,
+                    value: area,
           onChange: (e6) => {
             if (savedArea.ready) setArea(e6.target.value);
           },
           "aria-label": "\u0645\u0646\u0637\u0642\u062A\u0643"
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-suggest", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "av-suggest-label", children: "\u062C\u0631\u0628:" }),
-        ["\u0632\u064A\u0646\u0629 \u0631\u0645\u0636\u0627\u0646", "\u0641\u0648\u0627\u0646\u064A\u0633", "\u0645\u0644\u0627\u0628\u0633 \u0623\u0637\u0641\u0627\u0644", "\u0645\u0644\u0627\u0628\u0633 \u062D\u0631\u064A\u0645\u064A", "\u0623\u062D\u0630\u064A\u0629"].map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "av-suggest-chip", onClick: () => setQ(s), children: s }, s))
-      ] }),
       open && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(InstallSheet, { onClose: () => setOpen(false) })
     ] }) });
   }
@@ -15016,7 +15012,7 @@ Error generating stack: ` + i.message + `
       ] });
     }
     return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-results", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-results-search", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { className: "av-search-input", value: q, onChange: (e6) => setQ(e6.target.value), placeholder: "\u062F\u0648\u0631 \u0639\u0644\u0649 \u0623\u064A \u062D\u0627\u062C\u0629\u2026", "aria-label": "\u0628\u062D\u062B" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-results-search", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { className: "av-search-input", type: "search", enterKeyHint: "search", value: q, onChange: (e6) => setQ(e6.target.value), placeholder: "\u062F\u0648\u0631 \u0639\u0644\u0649 \u0623\u064A \u062D\u0627\u062C\u0629\u2026", "aria-label": "\u0628\u062D\u062B" }) }),
       cats === null && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Callout, { title: "\u0644\u0633\u0647 \u0645\u062C\u0645\u0639\u0646\u0627\u0634 \u0628\u064A\u0627\u0646\u0627\u062A \u062D\u0642\u064A\u0642\u064A\u0629 \u0639\u0646 \u0627\u0644\u062D\u0627\u062C\u0629 \u062F\u064A", tone: "note", children: [
         "\u0645\u0645\u0646\u0648\u0639 \u0646\u062E\u062A\u0631\u0639\u0644\u0643 \u0645\u0646\u062A\u062C\u0627\u062A. \u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0628\u062A\u0643\u0628\u0631\u060C \u0648\u062F\u0644\u0648\u0642\u062A\u064A \u062A\u0642\u062F\u0631 \u062A\u062F\u0648\u0631 \u0628\u0646\u0641\u0633\u0643:",
         fallbackQuery && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-gap10", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(ButtonLink, { href: mapsUrl(fallbackQuery), compact: true, children: [
@@ -15050,31 +15046,37 @@ Error generating stack: ` + i.message + `
               " \u0631\u064A\u0627\u0644"
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-sliders", dir: "ltr", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-              "input",
-              {
-                type: "range",
-                min: realMin,
-                max: realMax,
-                step: "1",
-                value: loV,
-                "aria-label": "\u0623\u0642\u0644 \u0633\u0639\u0631",
-                onChange: (e6) => setLo(Math.min(Number(e6.target.value), hiV))
-              }
-            ),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-              "input",
-              {
-                type: "range",
-                min: realMin,
-                max: realMax,
-                step: "1",
-                value: hiV,
-                "aria-label": "\u0623\u0639\u0644\u0649 \u0633\u0639\u0631",
-                onChange: (e6) => setHi(Math.max(Number(e6.target.value), loV))
-              }
-            )
+/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-sliders", dir: "ltr", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-slider-row", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "av-slider-cap", children: "\u0623\u0642\u0644\u0020\u0633\u0639\u0631" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                "input",
+                {
+                  type: "range",
+                  min: realMin,
+                  max: realMax,
+                  step: "1",
+                  value: loV,
+                  "aria-label": "\u0623\u0642\u0644\u0020\u0633\u0639\u0631",
+                  onChange: (e6) => setLo(Math.min(Number(e6.target.value), hiV))
+                }
+              )
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "av-slider-row", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "av-slider-cap", children: "\u0623\u0639\u0644\u0649\u0020\u0633\u0639\u0631" }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                "input",
+                {
+                  type: "range",
+                  min: realMin,
+                  max: realMax,
+                  step: "1",
+                  value: hiV,
+                  "aria-label": "\u0623\u0639\u0644\u0649\u0020\u0633\u0639\u0631",
+                  onChange: (e6) => setHi(Math.max(Number(e6.target.value), loV))
+                }
+              )
+            ] })
           ] })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "av-grid", children: visible.map((p) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProductCard2, { p, favs }, p.sku)) }),
